@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "OpenAlex",
   "author": {
     "orcid": "0000-0002-3847-192X",
@@ -9,7 +9,7 @@
     "publications": 11,
     "preprints": 1,
     "first_author": 6,
-    "citations": 132,
+    "citations": 133,
     "h_index": 6,
     "i10_index": 5
   },
@@ -31,7 +31,7 @@
           "self": true
         },
         {
-          "name": "Acosta G",
+          "name": "Acosta GB",
           "self": false
         },
         {
@@ -158,7 +158,7 @@
       "first_author": false,
       "co_first": false,
       "cited_by": 2,
-      "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2024/03/08/2024.03.07.581791.full.pdf",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934887/",
       "url": "https://doi.org/10.1016/j.neuropharm.2025.110522",
       "preprint": null,
       "links": [],
@@ -674,7 +674,7 @@
       ],
       "first_author": false,
       "co_first": true,
-      "cited_by": 34,
+      "cited_by": 35,
       "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0006899318302567",
       "url": "https://doi.org/10.1016/j.brainres.2018.05.010",
       "preprint": null,
