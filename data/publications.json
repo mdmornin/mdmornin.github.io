@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-15",
   "source": "OpenAlex",
   "author": {
     "orcid": "0000-0002-3847-192X",
@@ -260,7 +260,7 @@
       "first_author": true,
       "co_first": true,
       "cited_by": 5,
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/acer.15503",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12233104/pdf/nihms-2090621.pdf",
       "url": "https://doi.org/10.1111/acer.15503",
       "preprint": null,
       "links": [],
@@ -313,7 +313,7 @@
       ],
       "first_author": false,
       "co_first": false,
-      "cited_by": 8,
+      "cited_by": 6,
       "oa_url": "https://www.eneuro.org/content/eneuro/11/11/ENEURO.0379-24.2024.full.pdf",
       "url": "https://doi.org/10.1523/eneuro.0379-24.2024",
       "preprint": "https://doi.org/10.1101/2023.06.15.545101",
@@ -321,10 +321,10 @@
       "type_label": "Article"
     },
     {
-      "id": "W4401698931",
+      "id": "W4399456325",
       "doi": "10.7554/elife.99930",
       "title": "Neural basis of cognitive control signals in anterior cingulate cortex during delay discounting",
-      "date": "2024-08-19",
+      "date": "2024-06-08",
       "year": 2024,
       "type": "preprint",
       "venue": "eLife",
@@ -337,16 +337,16 @@
           "self": false
         },
         {
+          "name": "Emberly EG",
+          "self": false
+        },
+        {
           "name": "White S",
           "self": false
         },
         {
           "name": "Morningstar MD",
           "self": true
-        },
-        {
-          "name": "Emberly EG",
-          "self": false
         },
         {
           "name": "Linsenbardt DN",
@@ -367,10 +367,10 @@
       ],
       "first_author": false,
       "co_first": false,
-      "cited_by": 6,
+      "cited_by": 9,
       "oa_url": "https://elifesciences.org/reviewed-preprints/99930.pdf",
       "url": "https://doi.org/10.7554/elife.99930",
-      "preprint": "https://doi.org/10.1101/2024.06.07.597894",
+      "preprint": null,
       "links": [],
       "type_label": "Preprint"
     },
@@ -472,7 +472,7 @@
       ],
       "first_author": false,
       "co_first": false,
-      "cited_by": 12,
+      "cited_by": 14,
       "oa_url": "https://doi.org/10.1523/jneurosci.1490-23.2023",
       "url": "https://doi.org/10.1523/jneurosci.1490-23.2023",
       "preprint": null,
@@ -568,8 +568,8 @@
       ],
       "first_author": false,
       "co_first": false,
-      "cited_by": 27,
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219171/",
+      "cited_by": 28,
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219171/pdf/nihms-1817379.pdf",
       "url": "https://doi.org/10.1111/adb.13004",
       "preprint": null,
       "links": [],
@@ -602,8 +602,8 @@
       ],
       "first_author": true,
       "co_first": false,
-      "cited_by": 15,
-      "oa_url": "http://europepmc.org/pmc/articles/PMC7680402",
+      "cited_by": 16,
+      "oa_url": "https://europepmc.org/articles/PMC7680402",
       "url": "https://doi.org/10.1111/acer.14463",
       "preprint": null,
       "links": [],
@@ -611,7 +611,7 @@
     },
     {
       "id": "W2996486143",
-      "doi": "10.25394/pgs.11337296.v1",
+      "doi": "10.25394/pgs.11337296",
       "title": "Impact of Acute Ethanol Injections on Medial Prefrontal Cortex Neural Activity",
       "date": "2019-12-01",
       "year": 2019,
@@ -634,7 +634,7 @@
       "co_first": false,
       "cited_by": 0,
       "oa_url": "https://figshare.com/articles/thesis/Impact_of_Acute_Ethanol_Injections_on_Medial_Prefrontal_Cortex_Neural_Activity/11337296",
-      "url": "https://doi.org/10.25394/pgs.11337296.v1",
+      "url": "https://doi.org/10.25394/pgs.11337296",
       "preprint": null,
       "links": [],
       "type_label": "Thesis"
@@ -674,7 +674,7 @@
       ],
       "first_author": false,
       "co_first": true,
-      "cited_by": 35,
+      "cited_by": 34,
       "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0006899318302567",
       "url": "https://doi.org/10.1016/j.brainres.2018.05.010",
       "preprint": null,
