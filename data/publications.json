@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "OpenAlex",
   "author": {
     "orcid": "0000-0002-3847-192X",
@@ -9,9 +9,9 @@
     "publications": 11,
     "preprints": 1,
     "first_author": 6,
-    "citations": 133,
+    "citations": 134,
     "h_index": 6,
-    "i10_index": 5
+    "i10_index": 6
   },
   "publications": [
     {
@@ -158,7 +158,7 @@
       "first_author": false,
       "co_first": false,
       "cited_by": 2,
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934887/",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934887/pdf/nihms-2142990.pdf",
       "url": "https://doi.org/10.1016/j.neuropharm.2025.110522",
       "preprint": null,
       "links": [],
@@ -171,7 +171,7 @@
       "date": "2024-12-13",
       "year": 2024,
       "type": "article",
-      "venue": "Alcoholism Clinical and Experimental Research",
+      "venue": "Alcoholism: Clinical and Experimental Research",
       "volume": "49",
       "issue": "2",
       "pages": "315–331",
@@ -279,7 +279,7 @@
       "pages": "",
       "authors": [
         {
-          "name": "White S",
+          "name": "White SM",
           "self": false
         },
         {
@@ -341,7 +341,7 @@
           "self": false
         },
         {
-          "name": "White S",
+          "name": "White SM",
           "self": false
         },
         {
@@ -367,7 +367,7 @@
       ],
       "first_author": false,
       "co_first": false,
-      "cited_by": 9,
+      "cited_by": 10,
       "oa_url": "https://elifesciences.org/reviewed-preprints/99930.pdf",
       "url": "https://doi.org/10.7554/elife.99930",
       "preprint": null,
@@ -515,7 +515,7 @@
       "first_author": true,
       "co_first": false,
       "cited_by": 11,
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8488975/",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8488975/pdf/nihms-1739939.pdf",
       "url": "https://doi.org/10.1016/j.neuropharm.2021.108780",
       "preprint": null,
       "links": [],
@@ -538,7 +538,7 @@
           "self": false
         },
         {
-          "name": "White S",
+          "name": "White SM",
           "self": false
         },
         {
@@ -582,7 +582,7 @@
       "date": "2020-10-16",
       "year": 2020,
       "type": "article",
-      "venue": "Alcoholism Clinical and Experimental Research",
+      "venue": "Alcoholism: Clinical and Experimental Research",
       "volume": "44",
       "issue": "11",
       "pages": "2225–2238",
