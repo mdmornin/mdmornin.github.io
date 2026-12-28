@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "OpenAlex",
   "author": {
     "orcid": "0000-0002-3847-192X",
@@ -9,7 +9,7 @@
     "publications": 11,
     "preprints": 1,
     "first_author": 6,
-    "citations": 134,
+    "citations": 136,
     "h_index": 6,
     "i10_index": 6
   },
@@ -270,7 +270,7 @@
       "id": "W4404483553",
       "doi": "10.1523/eneuro.0379-24.2024",
       "title": "Impulsive Choices Emerge When the Anterior Cingulate Cortex Fails to Encode Deliberative Strategies",
-      "date": "2024-11-01",
+      "date": "2024-11-18",
       "year": 2024,
       "type": "article",
       "venue": "eNeuro",
@@ -568,7 +568,7 @@
       ],
       "first_author": false,
       "co_first": false,
-      "cited_by": 28,
+      "cited_by": 30,
       "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219171/pdf/nihms-1817379.pdf",
       "url": "https://doi.org/10.1111/adb.13004",
       "preprint": null,
