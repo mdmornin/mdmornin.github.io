@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hobby projects · Mitchell D. Morningstar</title>
+  <meta name="description" content="Interactive data projects by Mitchell Morningstar: a county atlas of work, drugs and health, the emotions in drug trip reports, a map of 115,431 dreams, and 125 years of ideas in neuroscience.">
+  <link rel="canonical" href="https://mdmornin.github.io/projects/">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hobby projects · Mitchell D. Morningstar">
+  <meta property="og:description" content="Interactive maps of US counties, trip reports, dreams and the history of neuroscience.">
+  <meta property="og:url" content="https://mdmornin.github.io/projects/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="projects.css">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../">M. D. Morningstar</a>
+      <nav aria-label="Site">
+        <a href="../">Home</a>
+        <a href="../#research">Research</a>
+        <a href="../#publications">Publications</a>
+        <a href="./" class="active" aria-current="page">Projects</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="sun" d="M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10Zm0-5v3m0 14v3M4.2 4.2l2.1 2.1m11.4 11.4l2.1 2.1M2 12h3m14 0h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Hobby projects</h1>
+    <p class="lede">Large public datasets, turned into maps you can play with. I build these for fun, outside my lab work.</p>
+
+    <div class="show">
+      <figure class="stage">
+        <canvas id="dots" role="img" aria-label="Dots arranged as a map of US counties"></canvas>
+        <figcaption>
+          <span id="cap">Each dot is a US county. Stronger color means more overdose deaths.</span>
+          <button type="button" id="play" hidden>Pause</button>
+        </figcaption>
+      </figure>
+
+      <ol class="projects">
+        <li data-shape="atlas" data-alt="Dots arranged as a map of US counties" data-cap="Each dot is a US county. Stronger color means more overdose deaths.">
+          <h2><a href="../gisBuilder/">County Atlas</a></h2>
+          <p>Overlay 101 measures of work, drugs and health on 3,142 US counties and test how they relate. The first question it asks: does factory piece-rate pay go with methamphetamine use?</p>
+          <p class="pub-links"><a href="../gisBuilder/">Open the atlas</a><a href="../gisBuilder/media/overdose_friendship_reel.mp4">Watch a 26-second video</a><a href="https://github.com/mdmornin/gisBuilder">Code</a></p>
+        </li>
+        <li data-shape="erowid" data-alt="Dots arranged as a map of drug trip reports" data-cap="Each dot is a trip report, near others like it. Color shows the type of drug.">
+          <h2><a href="../erowid-sentiment-analysis/">Emotional signatures of psychoactive drugs</a></h2>
+          <p>What 34 drugs feel like in people's own words, measured across 6,705 trip reports from the Erowid Experience Vault.</p>
+          <p class="pub-links"><a href="../erowid-sentiment-analysis/">Open the report</a><a href="https://github.com/mdmornin/erowid-sentiment-analysis">Code</a></p>
+        </li>
+        <li data-shape="dreams" data-alt="Dots arranged as a map of dream reports" data-cap="Each dot is a dream, near others like it. Color shows its category.">
+          <h2><a href="../dream-reports/">What people dream about</a></h2>
+          <p>A map of 115,431 dream reports from three public archives, sorted into ten categories and scored for emotion.</p>
+          <p class="pub-links"><a href="../dream-reports/">Open the map</a></p>
+        </li>
+        <li data-shape="neuro" data-alt="Dots arranged as a map of neuroscience and philosophy papers" data-cap="Each dot is a paper or book, near others like it. Color shows its subject.">
+          <h2><a href="../neuro-history/">Paradigms of the brain</a></h2>
+          <p>How 22 ideas about what the brain is rose and fell in neuroscience from 1900 to 2024, with a time machine you can play.</p>
+          <p class="pub-links"><a href="../neuro-history/">Open the history</a></p>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="wrap footer">
+    <p class="muted small">© <span id="year">2026</span> Mitchell D. Morningstar · <a href="../">Back to the homepage</a></p>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+  <script src="projects.js" defer></script>
+</body>
+</html>

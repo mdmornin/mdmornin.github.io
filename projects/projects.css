@@ -1,0 +1,50 @@
+/* Hobby projects page; everything else comes from ../assets/css/style.css */
+:root {
+  --c0: #2a78d6; --c1: #eb6834; --c2: #1baf7a; --c3: #eda100; --c4: #e87ba4; --c5: #008300; --c6: #6250d6; --c7: #e34948; --c8: #898781; --c9: #52514e;
+  --q0: #c9dcdc; --q1: #9cc3c5; --q2: #68a3a8; --q3: #35808a; --q4: #0e4a53; --q5: #dcd8cf;
+}
+:root[data-theme="dark"] {
+  --c0: #3987e5; --c1: #d95926; --c2: #199e70; --c3: #c98500; --c4: #d55181; --c5: #2f9a2f; --c6: #9085e9; --c7: #e66767; --c8: #898781; --c9: #c3c2b7;
+  --q0: #24393c; --q1: #33595d; --q2: #4b8186; --q3: #74b3b8; --q4: #c4f0f2; --q5: #33363a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c0: #3987e5; --c1: #d95926; --c2: #199e70; --c3: #c98500; --c4: #d55181; --c5: #2f9a2f; --c6: #9085e9; --c7: #e66767; --c8: #898781; --c9: #c3c2b7;
+    --q0: #24393c; --q1: #33595d; --q2: #4b8186; --q3: #74b3b8; --q4: #c4f0f2; --q5: #33363a;
+  }
+}
+
+.wrap { max-width: 74rem; }
+main h1 { margin-top: 2.75rem; }
+main .lede { max-width: 38rem; margin-bottom: 1.5rem; }
+
+.show { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(20rem, 1fr); gap: 2.5rem; align-items: start; }
+.stage { margin: 0; position: sticky; top: 4.5rem; }
+.stage canvas { display: block; width: 100%; height: min(34rem, calc(100vh - 11rem)); }
+.stage figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.6rem; font-size: .875rem; line-height: 1.45; color: var(--muted); }
+#play { flex: none; min-width: 4.8rem; font: inherit; padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
+#play[hidden] { display: none; }
+#play:hover { border-color: var(--accent); color: var(--accent); }
+
+.projects { list-style: none; margin: 0; padding: 0; }
+.projects li { padding: 1.05rem 1.2rem; border: 1px solid transparent; border-radius: var(--radius); transition: background .25s, border-color .25s; }
+.projects li.on { background: var(--surface); border-color: var(--line); }
+.projects h2 { font-size: 1.25rem; margin-bottom: .3rem; }
+.projects h2 a { color: var(--text); text-decoration: none; }
+.projects h2 a:hover { color: var(--accent); }
+.projects p { font-size: .94rem; line-height: 1.55; margin-bottom: .5rem; }
+.projects .pub-links { margin-bottom: 0; }
+.projects .pub-links a { font-size: .8rem; padding: .45rem .65rem; }
+
+@media (max-width: 860px) {
+  main h1 { margin-top: 1.75rem; }
+  main .lede { font-size: 1.1rem; margin-bottom: .75rem; }
+  .show { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .stage { top: 3.5rem; z-index: 2; background: var(--bg); padding: .5rem 0 .25rem; border-bottom: 1px solid var(--line); }
+  .stage canvas { height: min(38vh, 17rem); }
+  .stage figcaption { font-size: .8rem; }
+  .projects li { padding: 1.1rem 1rem; }
+  .projects h2 { font-size: 1.2rem; }
+}
+@media print { .stage { display: none; } .show { display: block; } }
+@media (prefers-reduced-motion: reduce) { .projects li { transition: none; } }

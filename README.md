@@ -32,6 +32,12 @@ Edit `data/publications_overrides.json` (DOIs bare and lower-case); pushing it r
 
 Keeping your ORCID record up to date is the most reliable way to make new papers appear.
 
+## Hobby projects page
+
+`projects/` is the splash page for the hobby projects. To add one, copy a `<li>` in `projects/index.html`
+and add a matching shape in `scripts/build_project_dots.py`, which reads the live reports and writes
+`projects/dots.json`. The short list on the homepage is plain HTML in `index.html`.
+
 ## Editing everything else
 
 All other content (bio, research themes, talks, experience) is plain HTML in `index.html`;
